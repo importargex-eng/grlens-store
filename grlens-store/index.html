@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GR Lens Distribuidora</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header>
+    <img src="assets/banner.jpg" alt="GR Lens Distribuidora" class="banner">
+  </header>
+
+  <main class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h3>Categorías</h3>
+      <ul class="menu"></ul>
+    </aside>
+
+    <!-- Contenido -->
+    <section class="content">
+      <h2>Productos</h2>
+      <div class="grid"></div>
+    </section>
+  </main>
+
+  <!-- Registro modal -->
+  <dialog id="registerDialog">
+    <form method="dialog" id="registerForm">
+      <h3>Registro</h3>
+      <label>Nombre y apellido
+        <input name="nombre" required />
+      </label>
+      <label>Correo electrónico
+        <input type="email" name="email" required />
+      </label>
+      <label>Zona
+        <input name="zona" required />
+      </label>
+      <label>Nombre de la óptica
+        <input name="optica" required />
+      </label>
+      <footer>
+        <button type="submit">Guardar</button>
+        <button type="button" id="cancelRegister">Cancelar</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    window.GS_WEBAPP_URL = ""; // acá va tu URL de Google Apps Script
+  </script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
